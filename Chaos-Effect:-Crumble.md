@@ -7,4 +7,4 @@ While active, Crumble causes the player to instantly break any block they begin 
 Crumble is always applicable
 
 ## Exclusivity
-Crumble is mutually exclusive with Midas Touch, Column Like You See 'Em and Chunky.
+Crumble is mutually exclusive with Midas Touch, Column Like You See 'Em and [Chunky](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Chunky).
