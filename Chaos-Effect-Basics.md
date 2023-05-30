@@ -1,0 +1,10 @@
+When a player spawns in a world for the first time, their Chaos Timer is set to 500 (25 seconds), and decrements every tick. When it is at or below zero, a random new Chaos Effect is applied to the player. However, not all Chaos Effects can be selected to be applied. Their Chaos Timer is then reset to a value between 200 and 1000 (10-50 seconds).
+
+## Chaos Effect Selection
+There are two major ways a Chaos Effect can be a suitable candidate to be applied: Applicability and Exclusivity.
+
+### Chaos Effect Applicability
+In order to be applied, a Chaos Effect must be applicable. Some Chaos Effects are always applicable, while others are only applicable in certain situations. Butter Fingers for example, is only applicable if the player is holding something in either their main hand or off hand.
+
+### Chaos Effect Exclusivity
+Some Chaos Effects can not be applied while others are active. These Chaos Effects are said to be mutually exclusive with each other.
