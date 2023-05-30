@@ -13,3 +13,7 @@ A list of commonly used terms throughout the wiki in regards to this mod.
 
 # Where to Start
 A list of articles to start at!
+
+# History
+
+The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are mods inspired by the mod ["Super Mario 64: Chaos Edition"](https://mario64hacks.fandom.com/wiki/Super_Mario_64_Chaos_Edition) and function very similarly. MCCE aims to capture a similar kind of play experience; offering hectic, chaotic, "seemingly sentient" gameplay.
