@@ -1,0 +1,10 @@
+Cycle Of Life is a Timed Chaos Effect. It lasts anywhere from 500 to 1000 ticks.
+
+## Effects
+While active, Cycle Of Life sets the player's health to a random value between 1 (inclusive) and the player's max health (exclusive) every tick. It also plays a UI button click sound every time.
+
+## Applicability
+Cycle Of Life is always applicable.
+
+## Exclusivity
+Cycle Of Life is mutually exclusive with [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death).
