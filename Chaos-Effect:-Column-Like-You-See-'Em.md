@@ -1,0 +1,10 @@
+Column Like You See 'Em is a Timed Chaos Effect.
+
+## Effect
+While active, any block the player breaks will have all blocks with the same X and Z coordinate be removed as well, leaving a hole straight to the void. The removed blocks don't drop anything or otherwise damage the player's tool.
+
+## Applicability
+Column Like You See 'Em is always applicable.
+
+## Exclusivity
+Column Like You See 'Em is mutually exclusive with Crumble.
