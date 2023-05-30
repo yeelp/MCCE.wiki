@@ -1,4 +1,4 @@
-Column Like You See 'Em is a Timed Chaos Effect.
+Column Like You See 'Em is a Timed Chaos Effect. It lasts anywhere from 1600 to 2400 ticks
 
 ## Effect
 While active, any block the player breaks will have all blocks with the same X and Z coordinate be removed as well, leaving a hole straight to the void. The removed blocks don't drop anything or otherwise damage the player's tool.
