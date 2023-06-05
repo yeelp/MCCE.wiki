@@ -1,4 +1,4 @@
-Equilibrium is a Timed Chaos Effect.
+Equilibrium is a Timed Chaos Effect. It lasts anywhere from 1500 ticks to 2000 ticks.
 
 ## Effect
 While Equilibrium is active, whenever the player's current health plus their absorption amount is greater than half their maximum health, they receive the Poison II status effect for the remaining duration of Equilibrium (if they don't have the status effect already), and any Regeneration effects are removed.
