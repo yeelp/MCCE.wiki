@@ -7,4 +7,4 @@ While Double Time is active, the affected player's Chaos Timer ticks down twice 
 Double Time is always applicable.
 
 ## Exclusivity
-Double Time is not mutually exclusive with any Chaos Effects
+Double Time is not mutually exclusive with any other Chaos Effect.
