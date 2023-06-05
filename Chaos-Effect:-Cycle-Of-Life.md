@@ -7,4 +7,4 @@ While active, Cycle Of Life sets the player's health to a random value between 1
 Cycle Of Life is always applicable.
 
 ## Exclusivity
-Cycle Of Life is mutually exclusive with [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death).
+Cycle Of Life is mutually exclusive with [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death) and [Equilibirum](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium).
