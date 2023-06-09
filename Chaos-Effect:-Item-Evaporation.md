@@ -2,7 +2,7 @@ Item Evaporation is a Timed Chaos Effect. It lasts anywhere from 2500 to 3700 ti
 
 ## Effects
 While active, Item Evaporation turns any item picked up into a Structure Void. The Structure void will have one of three possible names:
-- /dev/null
+- /dev/null/
 - Null
 - Void
 
