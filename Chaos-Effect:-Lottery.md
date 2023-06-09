@@ -19,7 +19,7 @@ Lottery can only be triggered one during its duration. After it is triggered, Lo
 |Bedrock|0.5%|
 |Reinforced Deepslate|0.5%|
 
-The amount of items dropped is a random amount from a single item (1) to a full stack (64). The item is dropped with a higher velocity then regular block drops, with a lateral velocity contained in the range `(-e/10, e/10)`, and vertical velocity contained in the range `(0, e/10)`, where *e* is Euler's constant.
+Only the listed items will drop from Lottery, and only one item type will drop. The amount of items dropped is a random amount from a single item (1) to a full stack (64). The item is dropped with a higher velocity then regular block drops, with a lateral velocity contained in the range `(-e/10, e/10)`, and vertical velocity contained in the range `(0, e/10)`, where *e* is Euler's constant.
 
 ## Applicability
 Lottery is always applicable.
