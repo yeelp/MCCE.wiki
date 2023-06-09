@@ -1,7 +1,7 @@
 Butter Fingers is an Instant Chaos Effect.
 
 ## Effect
-Butter fingers makes the player drop whatever items they are holding in their main hand and off hand. This can be particularly detrimental if Item Evaporation is active.
+Butter fingers makes the player drop whatever items they are holding in their main hand and off hand. This can be particularly detrimental if [Item Evaporation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Evaporation) is active.
 
 ## Applicability
 Butter Fingers is only applicable if the player is holding something in their main or off hands.
