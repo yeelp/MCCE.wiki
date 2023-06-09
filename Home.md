@@ -12,7 +12,7 @@ A list of commonly used terms throughout the wiki in regards to this mod.
 - Chaos Timer: The time left (in ticks, where twenty ticks is one second) until a new Chaos Effect is applied to the player.
 
 # Where to Start
-A list of articles to start at!
+Take a look at [Chaos Effects Basics](https://github.com/yeelp/MCCE/wiki/Chaos-Effect-Basics) to learn about how the mod works more in details. Or check out [Chaos Effect Hierarchy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect-Hierarchy) for a breakdown of the different types of Chaos Effects.
 
 # History
 
