@@ -7,4 +7,4 @@ Rainbow alters the hue of the player's HUD, shifting through the rainbow. In the
 Rainbow is always applicable.
 
 ## Exclusivity
-Rainbow is not mutually exclusive with any Chaos Effect.
+Rainbow is mutually exclusive with [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game).
