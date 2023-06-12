@@ -1,3 +1,5 @@
+![](https://raw.githubusercontent.com/yeelp/MCCE/1.19/images/MCCE_logo.png)
+
 Welcome to the MCCE wiki!
 
 This wiki documents mechanics and features of MCCE! It includes a breakdown of the inner workings of MCCE and an explanation of each feature.
