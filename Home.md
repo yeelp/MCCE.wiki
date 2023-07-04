@@ -13,7 +13,7 @@ If you want to see what MCCE is all about, check out the trailer on YouTube:
 # Terminology
 A list of commonly used terms throughout the wiki in regards to this mod.
 
-- MCCE: "Minecraft: Chaos Edition" - the name of the mod.
+- MCCE: "Minecraft: Chaos Edition" - the name of the mod. Officially, the mod is just called Chaos Edition.
 - Chaos Effect: An effect that gets applied to the player during play. Exact effect varies drastically from Chaos Effect to Chaos Effect. Check a Chaos Effect's specific wiki page for more details.
 - Chaos Timer: The time left (in ticks, where twenty ticks is one second) until a new Chaos Effect is applied to the player.
 
