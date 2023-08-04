@@ -1,4 +1,4 @@
-The Chaos Command is a server command to apply specific Chaos Effects to the user.
+The Chaos Command is a server command to apply, remove or check for specific Chaos Effects to/on the user.
 
 # Syntax and Usage
 Notice the below command syntax does not include a player argument, the result of the command is always applied to the executing player. Trying to execute this command on another mob via the `/execute` command will not work, unless `/execute` is used to make other players execute the command.
