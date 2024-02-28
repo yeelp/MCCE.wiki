@@ -8,3 +8,9 @@ Bouncy is only applicable if [Press L To Levitate](https://github.com/yeelp/MCCE
 
 ## Exclusivity
 Bouncy is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
+|1.1    |Now mutually exclusive with the new [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy)|
