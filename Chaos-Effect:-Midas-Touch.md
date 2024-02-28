@@ -3,7 +3,7 @@ Midas Touch is a Timed Chaos Effect. It lasts anywhere from 700 to 1300 ticks.
 ## Effects
 While Midas Touch is active, any solid, non fluid block the player stands on, interacts with or attempts to mine will turn into Gold Blocks. Any items the player holds in their hands or are wearing will be transmuted into golden variants with the following rules:
 
-1. The item is checked to see if it is in the blacklist. Blacklisted items are not transmuted. The blacklisted items are: Bell, Raw Gold, Raw Gold Block, Gold Block, and Enchanted Golden Apple. Items in this list ignore all steps; nothing is done to them.
+1. The item is checked to see if it is in the blacklist. Blacklisted items are not transmuted. The blacklisted items are: Bell, Raw Gold, Raw Gold Block, Gold Block, Light Weighted Pressure Plate, Golden Apple, and Enchanted Golden Apple. Items in this list ignore all steps; nothing is done to them.
 1. Tools are transmuted into golden variants.
 1. Armor is transmuted into golden variants.
 1. If the item is an Apple, a check is done to see if the stack has the enchantment glint. This can be from the result of applying an enchantment to the item or via the [Glint](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Glint) effect.
@@ -25,3 +25,10 @@ Midas Touch is always applicable.
 
 ## Exclusivity
 Midas Touch is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
+|1.01   |Midas Touch now uses block tags for checking pressure plates, and now correctly transmutes pressure plates into Light Weighted Pressure Plates|
+|1.1    |Golden Apples are no longer transmuted into Raw Gold|
