@@ -26,3 +26,8 @@ Lottery is always applicable.
 
 ## Exclusivity
 Lottery is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
