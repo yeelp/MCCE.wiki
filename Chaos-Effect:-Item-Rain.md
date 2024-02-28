@@ -1,7 +1,7 @@
 Item Rain is a Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks when applied.
 
 ## Effect
-When applied, Item Rain will cause a random item to fall from the sky every tick. There are no restrictions on what items can fall from the sky. The item will spawn at the build limit and will be spawn no further than 15 blocks away from the player in each direction. While any item is possible, including snapshot items that are disabled and even Bundles, there are some caveats to some items:
+When applied, Item Rain will cause a random item to fall from the sky every tick. There are no restrictions on what items can fall from the sky. The item will spawn at the build limit and will be spawn no further than 15 blocks away from the player horizontally. While any item is possible, including snapshot items that are disabled and even Bundles, there are some caveats to some items:
 - Items will never be enchanted
 - Tools and armor will always be at full durability
 - Shulker Boxes and Bundles will always be empty.
