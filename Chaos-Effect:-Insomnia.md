@@ -8,3 +8,8 @@ Insomnia is only applicable to player in dimensions where beds work and when it 
 
 ## Exclusivity
 Insomnia is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
