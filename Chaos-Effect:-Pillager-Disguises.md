@@ -18,3 +18,8 @@ Pillager Disguises is only applicable if the player is in the Overworld.
 
 ## Exclusivity
 Pillager Disguises is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
