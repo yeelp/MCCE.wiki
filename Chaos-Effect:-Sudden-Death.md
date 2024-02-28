@@ -7,4 +7,10 @@ Sudden Death sets the player's maximum health to 1 and sets their attack damage 
 Sudden Death is applicable so long as the player doesn't have the Wither status effect.
 
 ## Exclusivity
-Sudden is mutually exclusive with [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life) and [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium).
+Sudden Death is mutually exclusive with [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life), [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium), [Undead](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Undead), [Bat Bomb](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bat-Bomb), [Lovable Phantom](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lovable-Phantom) and [Hearty](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Hearty).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
+|1.1    |Now mutually exclusive with the new Undead, Bat Bomb, Lovable Phantom and Hearty Chaos Effects|
