@@ -8,3 +8,8 @@ Butter Fingers is only applicable if the player is holding something in their ma
 
 ## Exclusivity
 Butter Fingers is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
