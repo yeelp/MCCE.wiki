@@ -1,7 +1,7 @@
 Mob Rain is a Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks when applied.
 
 ## Effect
-When applied, Mob Rain will cause a random entity to fall from the sky every tick. Only certain entities can fall from the sky in this manner, including:
+When applied, Mob Rain will cause a random entity to fall from the sky every tick. The entity will spawn at the build limit and will spawn no further than 15 blocks away from the player horizontally. Only certain entities can fall from the sky in this manner, including:
 - Arrows
 - Axolotls
 - Camels
