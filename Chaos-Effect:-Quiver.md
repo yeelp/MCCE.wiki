@@ -9,6 +9,9 @@ Quiver is always applicable.
 ## Exclusivity
 Quiver is not mutually exclusive with any Chaos Effect.
 
+## Enabling
+In the config file under the `game` section is the option `quiver`. It is default to `false`. Setting it to `true` allows Quiver to be applied in game.
+
 ## History
 |Version|Notes|
 |:-----:|:----|
