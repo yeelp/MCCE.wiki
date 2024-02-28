@@ -8,3 +8,8 @@ Chunky is always applicable
 
 ## Exclusivity
 Chunky is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
