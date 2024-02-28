@@ -8,3 +8,8 @@ Press L To Levitate is always applicable.
 
 ## Exclusivity
 Press L To Levitate is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
