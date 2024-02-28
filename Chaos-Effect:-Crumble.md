@@ -8,3 +8,8 @@ Crumble is always applicable
 
 ## Exclusivity
 Crumble is mutually exclusive with [Midas Touch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Midas-Touch), [Column Like You See 'Em](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Column-Like-You-See-'Em) and [Chunky](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Chunky).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
