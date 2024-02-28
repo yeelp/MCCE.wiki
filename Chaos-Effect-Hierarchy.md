@@ -2,7 +2,7 @@ The following diagram outlines the internal structure of Chaos Effects. Square l
 
 (Note: this diagram is a high level overview and not an actual class diagram of how the Chaos Effects are implemented)
 
-![](https://raw.githubusercontent.com/yeelp/MCCE/1.19/docs/images/chaosstructure.png)
+![](https://raw.githubusercontent.com/yeelp/MCCE/1.20.4/docs/images/chaosstructure.png)
 
 Ignoring the "Chaos Effect" root category, there are two base types of Chaos Effects: Lasting Chaos Effects and Instant Chaos Effects.
 
