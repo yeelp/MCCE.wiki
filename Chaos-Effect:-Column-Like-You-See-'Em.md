@@ -8,3 +8,8 @@ Column Like You See 'Em is always applicable.
 
 ## Exclusivity
 Column Like You See 'Em is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
