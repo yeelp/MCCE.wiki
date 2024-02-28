@@ -18,3 +18,8 @@ Equilibrium is always applicable
 
 ## Exclusivity
 Equilibrium is mutually exclusive with [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life) and [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
