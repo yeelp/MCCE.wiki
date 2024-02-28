@@ -1,4 +1,4 @@
-The following diagram outlines the internal structure of Chaos Effects. Square light blue boxes represent a hierarchy category (it's merely a classification) rounded dark blue boxes represent types of Chaos Effects within that specified category.
+The following diagram outlines the internal structure of Chaos Effects. Square dark blue boxes represent a hierarchy category (it's merely a classification) rounded light blue boxes represent types of Chaos Effects within that specified category.
 
 (Note: this diagram is a high level overview and not an actual class diagram of how the Chaos Effects are implemented)
 
@@ -29,3 +29,9 @@ Attribute Chaos Effects are a small type of Lasting Chaos Effects. They work by 
 #### Triggered Chaos Effects 
 
 Triggered Chaos Effects are another small type of Lasting Chaos Effects. They have a set amount of times they can activate during the duration. After they've "activated" that set number of times, it won't activate any more for the duration and the effect duration must naturally expire before it can be applied again.
+
+#### Interval Chaos Effects
+Introduced in 1.1, Interval Chaos Effects are a small type of Lasting Chaos Effects. They have an effect that periodically activates. The time it takes for it to activate again is called the activation interval. Some Interval Chaos Effects have a fixed activation interval, whereas others have activation intervals that change in length every activation.
+
+#### Interval Triggered Chaos Effects
+Also introduced in 1.1, Interval Triggered Chaos Effects are similar to both Interval Chaos Effects and Triggered Chaos Effects; That have a certain number of times they can activate and may activate once every activation interval.
