@@ -10,3 +10,8 @@ Inverse is always applicable
 
 ## Exclusivity
 Inverse is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
