@@ -15,3 +15,8 @@ Item Evaporation is always applicable.
 
 ## Exclusivity
 Item Evaporation is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
