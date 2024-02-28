@@ -8,3 +8,8 @@ Null is always applicable.
 
 ## Exclusivity
 Null is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
