@@ -10,3 +10,8 @@ Double Trouble is always applicable.
 
 ## Exclusivity
 Double Trouble is not mutually exclusive with any other Chaos Effects.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
