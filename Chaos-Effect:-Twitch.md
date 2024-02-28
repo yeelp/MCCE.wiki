@@ -8,3 +8,8 @@ Twitch is always applicable.
 
 ## Exclusivity
 Twitch is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
