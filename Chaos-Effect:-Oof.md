@@ -8,3 +8,8 @@ Oof is always applicable.
 
 ## Exclusivity
 Oof is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
