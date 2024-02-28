@@ -8,3 +8,8 @@ Back To Square One is only applicable while the player is in the Overworld. Even
 
 ## Exclusivity
 Back To Square One is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
