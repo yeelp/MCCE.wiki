@@ -35,3 +35,8 @@ Stick It To Them is only applicable if the player has a free slot open in their 
 
 ## Exclusivity
 Stick It To Them is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
