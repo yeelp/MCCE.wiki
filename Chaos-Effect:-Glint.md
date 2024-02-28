@@ -9,4 +9,9 @@ The item in the player's main hand will always have the enchantment glint applie
 Glint is only applicable if the player's main inventory is not empty.
 
 ## Exclusivity
-Glint is not mutually exclusive with any Chaos Effect. 
+Glint is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
