@@ -32,3 +32,8 @@ For Enchantment to be applicable, the player must be holding an item in their ma
 
 ## Exclusivity
 Enchantment is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
