@@ -8,3 +8,8 @@ Rainbow is always applicable.
 
 ## Exclusivity
 Rainbow is mutually exclusive with [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
