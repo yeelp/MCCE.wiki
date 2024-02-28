@@ -8,3 +8,8 @@ Wrap Around is only applicable in the End.
 
 ## Exclusivity
 Wrap Around is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
