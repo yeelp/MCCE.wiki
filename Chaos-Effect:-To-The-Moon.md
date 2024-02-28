@@ -8,3 +8,8 @@ To The Moon is always applicable.
 
 ## Exclusivity
 To The Moon is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
