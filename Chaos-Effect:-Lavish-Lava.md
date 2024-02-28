@@ -8,3 +8,8 @@ Lavish Lava is only applicable when the player is in the Nether. Lavish Lava is 
 
 ## Exclusivity
 Lavish Lava is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
