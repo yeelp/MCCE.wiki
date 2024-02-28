@@ -8,3 +8,8 @@ Update Aquatic is only applicable when the player is wet (in water or rain).
 
 ## Exclusivity
 Update Aquatic is not mutually exclusive with any Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
