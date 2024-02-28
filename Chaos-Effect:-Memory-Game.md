@@ -8,3 +8,8 @@ Memory Game is always applicable.
 
 ## Exclusivity
 Memory Game is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
