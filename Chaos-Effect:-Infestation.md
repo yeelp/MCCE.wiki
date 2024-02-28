@@ -8,3 +8,9 @@ Infestation is always applicable
 
 ## Exclusivity
 Infestation can not be applied if [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death) is active.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
+|1.1    |Any Silverfish now named George will have their max health set to 200 and will drop the Blocks music disc when killed|
