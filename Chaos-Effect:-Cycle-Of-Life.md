@@ -8,3 +8,9 @@ Cycle Of Life is only applicable if the player has a max health above 1.
 
 ## Exclusivity
 Cycle Of Life is mutually exclusive with [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death) and [Equilibirum](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium).
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.0    |Introduced|
+|1.1    |Only applicable if max health is above 1 (used to always be applicable)|
