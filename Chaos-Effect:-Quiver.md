@@ -10,7 +10,7 @@ Quiver is always applicable.
 Quiver is not mutually exclusive with any Chaos Effect.
 
 ## Enabling
-In the config file under the `game` section is the option `quiver`. It is default to `false`. Setting it to `true` allows Quiver to be applied in game.
+In the config file under the `game` section is the option `quiver`. It is default to `false`. Setting it to `true` allows Quiver to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
 
 ## History
 |Version|Notes|
