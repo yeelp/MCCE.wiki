@@ -6,9 +6,12 @@ This wiki documents mechanics and features of MCCE! It includes a breakdown of t
 
 MCCE is a mod that has a **drastically different play experience** if **played blind**. Reading the wiki in detail will prevent a blind play experience. Note the experience isn't ruined by playing blind, it's just different.
 
-If you want to see what MCCE is all about, check out the trailer on YouTube:
+If you want to see what MCCE is all about, check out the 1.1 trailer on YouTube:
 
-[![Chaos Edition Trailer](https://img.youtube.com/vi/QMwUW1b83pU/0.jpg)](https://www.youtube.com/watch?v=QMwUW1b83pU)
+[![Chaos Edition Trailer](https://img.youtube.com/vi/5Jm8BnikZ3U/0.jpg)](https://youtu.be/5Jm8BnikZ3U)
+
+#### Older Trailers
+- [1.0.2 Trailer](https://youtu.be/QMwUW1b83pU)
 
 # Terminology
 A list of commonly used terms throughout the wiki in regards to this mod.
@@ -26,7 +29,40 @@ For configuring Optional Chaos Effects, check out the [Config](https://github.co
 The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are mods inspired by the mod ["Super Mario 64: Chaos Edition"](https://mario64hacks.fandom.com/wiki/Super_Mario_64_Chaos_Edition) and function very similarly. MCCE aims to capture a similar kind of play experience; offering hectic, chaotic, "seemingly sentient" gameplay.
 
 # Little Trivia Section
-The following 24 of 40 possible Chaos Effects appear in the trailer, in order of appearance:
+The following 34 of 62 possible Chaos Effects appear in the 1.1 trailer, in order of appearance:
+- [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
+- [Repeating](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Repeating) (Repeated [Sound](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sound) 3 times)
+- [Midas Touch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Midas-Touch)
+- [Giant](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Giant)
+- [Particle](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Particle) (With Soul Speed particles. Later on with Note Block particles)
+- [Infestation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Infestation)
+- [Stutter Sound](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Stutter-Sound)
+- [Item Evaporation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Evaporation)
+- [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy)
+- [Hearty](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Hearty)
+- [SuperFish!](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-SuperFish!)
+- [Oof](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Oof)
+- [Glint](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Glint) (Applied to the stack of Stone Pickaxe)
+- [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium)
+- [Twitch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Twitch)
+- [Magnet](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Magnet)
+- [Reorganize](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Reorganize)
+- [Back To Square One](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Back-To-Square-One)
+- [Equipment Randomizer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equipment-Randomizer)
+- [Fish Launcher](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Fish-Launcher)
+- [Mob Vision](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Vision)
+- [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death)
+- [My Body As A Shield](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-My-Body-As-A-Shield)
+- [Press L To Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-To-Levitate)
+- [Triple Threat](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Triple-Threat) (Applied [Ghast](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ghast), Equipment Randomizer, and - [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game))
+- [Lovable Phantom](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lovable-Phantom)
+- [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow)
+- [To The Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-The-Moon)
+- [Item Rain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Rain)
+- [Mob Rain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Rain)
+- [Chunky](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Chunky)
+
+The following 24 of 40 possible Chaos Effects appear in the 1.0.2 trailer, in order of appearance:
 
 - [Press L To Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-To-Levitate)
 - [Oof](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Oof)
