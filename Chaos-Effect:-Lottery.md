@@ -1,7 +1,7 @@
-Lottery is a Triggered Chaos Effect. It lasts anywhere from 3000 to 5000 ticks.
+Lottery is a Triggered Chaos Effect. It lasts anywhere from 3000 to 5000 ticks and can be triggered only once.
 
 ## Effects
-Lottery can only be triggered once during its duration. After it is triggered, Lottery will do nothing until the duration expires and the effect is applied again. Lottery is triggered when the player breaks a block with a pickaxe that has the `mineable/pickaxe` tag. When triggered, Lottery will, in addition to normal block drops, if any, drop additional items, pulling from a weighted table. The chances of getting any item are shown below:
+Lottery is triggered when the player breaks a block with a pickaxe that has the `mineable/pickaxe` tag. When triggered, Lottery will, in addition to normal block drops, if any, drop additional items, pulling from a weighted table. The chances of getting any item are shown below:
 
 |Item|% Chance|
 |:-:|-:|
