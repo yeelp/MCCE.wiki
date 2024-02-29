@@ -7,7 +7,7 @@ Bouncy turns off player drag for the duration, reducing the impact block frictio
 Bouncy is only applicable if [Press L To Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-To-Levitate) or [To The Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-The-Moon) are not active. Note that Press L To Levitate and To The Moon *can* be applied later, even if Bouncy is active.
 
 ## Exclusivity
-Bouncy is not mutually exclusive with any other Chaos Effect.
+Bouncy is mutually exclusive with [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy).
 
 ## History
 |Version|Notes|
