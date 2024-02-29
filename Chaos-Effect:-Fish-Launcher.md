@@ -8,3 +8,8 @@ Fish Launcher is always applicable.
 
 ## Exclusivity
 Fish Launcher is not mutually exclusive with any other Chaos Effect.
+
+## History
+|Version|Notes|
+|:-----:|:----|
+|1.1    |Introduced|
