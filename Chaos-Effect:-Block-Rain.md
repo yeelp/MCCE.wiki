@@ -14,7 +14,7 @@ Block Rain is only applicable if the player's current position is exposed to the
 Block Rain is not exclusive with any other Chaos Effect.
 
 ## Enabling
-In the config file under the `game` section is the options `blockrain`. It is default to false. Setting it to `true` allows Block Rain to be applied in game.
+In the config file under the `game` section is the option `blockrain`. It is default to false. Setting it to `true` allows Block Rain to be applied in game.
 
 ## History
 |Version|Notes|
