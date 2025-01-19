@@ -5,6 +5,8 @@ When Glint is applied, each item stack in the player's main inventory (hotbar in
 
 The item in the player's main hand will always have the enchantment glint applied to it when Glint is applied.
 
+As of version 1.2, Glint will also randomly apply to the player's armor slots and offhand as well.
+
 ## Applicability
 Glint is only applicable if the player's main inventory is not empty.
 
@@ -15,3 +17,4 @@ Glint is not mutually exclusive with any Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now applies to armor and offhand randomly.|
