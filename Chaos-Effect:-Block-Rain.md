@@ -22,4 +22,4 @@ In the config file under the `game` section is the option `blockrain`. It is def
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Effect is no longer an Optional effect. It also can not be the first effect.|
+|1.2    |Effect is no longer an Optional effect. It also can not be the first effect|
