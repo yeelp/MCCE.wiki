@@ -1,4 +1,4 @@
-Block Rain is an Optional Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks when applied.
+Block Rain is a Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks when applied. It was Optional in version 1.1.
 
 ## Effect
 When applied, Block Rain will cause a random block to fall from the sky every tick. Only non portal blocks can fall from the sky (though End Gateways are exempt from this). The block will spawn at the build limit and will be spawn no further than 15 blocks away from the player horizontally. While mostly any block is possible, including snapshot blocks that are disabled, there are some caveats to some blocks:
@@ -14,9 +14,10 @@ Block Rain is only applicable if the player's current position is exposed to the
 Block Rain is not exclusive with any other Chaos Effect.
 
 ## Enabling
-In the config file under the `game` section is the option `blockrain`. It is default to false. Setting it to `true` allows Block Rain to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
+In the config file under the `game` section is the option `blockrain`. It is default to false (defaults to true in 1.2+). Setting it to `true` allows Block Rain to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Effect is no longer an Optional effect.|
