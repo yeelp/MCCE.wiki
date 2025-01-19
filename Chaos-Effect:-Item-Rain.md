@@ -7,6 +7,7 @@ When applied, Item Rain will cause a random item to fall from the sky every tick
 - Shulker Boxes and Bundles will always be empty.
 - Potions, Splash Potions, Lingering Potions and Tipped Arrows will have no potion effects.
 
+In version 1.2+, the items spawned by Item Rain will despawn 1200 ticks after the effect expires.
 ## Applicability
 Item Rain can not be the first effect for players that spawn in the world for the first time.
 
@@ -19,4 +20,4 @@ Item Rain is not exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Can no longer be the first effect|
+|1.2    |Can no longer be the first effect, all items now despawn 1200 ticks after the effect expires|
