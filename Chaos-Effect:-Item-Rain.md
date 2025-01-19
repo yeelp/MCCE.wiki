@@ -11,7 +11,7 @@ In version 1.2+, the items spawned by Item Rain will despawn 1200 ticks after th
 ## Applicability
 Item Rain can not be the first effect for players that spawn in the world for the first time.
 
-Item Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player mus just be exposed to the sky for Item Rain to apply. However, even if these conditions are met, there is a 25% chance that Item Rain can't be selected.
+Item Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player must just be exposed to the sky for Item Rain to apply. However, even if these conditions are met, there is a 25% chance that Item Rain can't be selected.
 
 ## Exclusivity
 Item Rain is not exclusive with any other Chaos Effect.
