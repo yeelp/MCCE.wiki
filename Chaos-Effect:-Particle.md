@@ -33,4 +33,4 @@ Particle is not mutually exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Added Omen particles, Trial spawner particles and Torck particles|
+|1.2    |Added Omen particles, Trial spawner particles and Torch particles|
