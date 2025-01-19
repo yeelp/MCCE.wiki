@@ -19,3 +19,4 @@ Item Rain is not exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Can no longer be the first effect|
