@@ -72,7 +72,7 @@ When applied, Mob Rain will cause a random entity to fall from the sky every tic
 
 All living entities spawn without equipment, even if they would normally always spawn with equipment (Like Skeletons and Vindicators). Projectiles like Arrows, Spectral Arrows and Tridents can not be picked up. Wardens will always survive the fall and then immediately burrow into the "ground" and despawn. Mobs will almost always die upon contact with the ground due to the fall distance, unless they fell in something that prevents fall damage. In addition, having an effect like [Pillager Disguises](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Pillager-Disguises) active will cause any nearby Villagers that fall to turn into into an Illager, which will reset their fall distance, causing them to likely survive the fall and they will have strong and potentially enchanted equipment.
 
-Any mob spawned by this effect will be persistent if it is hostile. Regardless, it will automatically despawn 2400 ticks after the effect expires. If the mob transformed (Like a Piglin into a Zombified Piglin), they will not despawn and will remain persistent.
+Any mob spawned by this effect will be persistent if it is hostile. Regardless, it will automatically despawn 1200 (2400 in version 1.1) ticks after the effect expires. If the mob transformed (Like a Piglin into a Zombified Piglin), they will not despawn and will remain persistent.
 ## Applicability
 Mob Rain can not be the first effect a player receives after spawning in the world for the first time.
 
@@ -85,4 +85,4 @@ Mob Rain is not exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Added Bogged to list, removed Slime and Magma Cube|
+|1.2    |Added Bogged to list, removed Slime and Magma Cube, lowered despawn duration to 1200 ticks after effect expires)|
