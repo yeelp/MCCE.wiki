@@ -8,6 +8,8 @@ When applied, Block Rain will cause a random block to fall from the sky every ti
 - The falling blocks will drop no item if it falls on something like a torch.
 
 ## Applicability
+Block Rain can not be the first effect applied to a player when they spawn into the world for the first time.
+
 Block Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player mus just be exposed to the sky for Block Rain to apply. However, even if these conditions are met, there is a 25% chance that Block Rain can't be selected.
 
 ## Exclusivity
@@ -20,4 +22,4 @@ In the config file under the `game` section is the option `blockrain`. It is def
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Effect is no longer an Optional effect.|
+|1.2    |Effect is no longer an Optional effect. It also can not be the first effect.|
