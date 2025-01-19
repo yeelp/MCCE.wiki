@@ -24,6 +24,13 @@ Sound plays a random sound from the options below:
 - Ward Music Disc
 - Enderman Teleport
 
+In version 1.2, Sound can also pick from the following:
+- Vault Activating
+- Ominous Trial Spawner Activating
+- Ominous Trial Spawning an Item
+- Ambient Cave Noises
+- Note Block Pling
+
 ## Applicability
 Sound is always applicable.
 
@@ -34,3 +41,4 @@ Sound is not mutually exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Added new sounds|
