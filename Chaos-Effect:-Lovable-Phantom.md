@@ -8,6 +8,8 @@ Every activation interval, Lovable Phantom checks if a Phantom spawned by this e
 When the effect expires, any Phantom spawned by this effect despawns immediately.
 
 ## Applicability
+Lovable Phantom can not be the first effect a player receives when spawning into the world for the first time.
+
 Lovable Phantom is always applicable.
 
 ## Exclusivity
@@ -17,3 +19,4 @@ Lovable Phantom is mutually exclusive with [Sudden Death](https://github.com/yee
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Can no longer be the first effect|
