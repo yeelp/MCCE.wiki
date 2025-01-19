@@ -17,6 +17,9 @@ When applied, There is a 1 in 3 chance Particle will spawn a random particle eff
 - Ash particles from the Basalt Deltas
 - Spark particles from the Lightning Rod
 - Bubble particles from the Bubble Column.
+- Omen particles (1.2+); The particles when having a Raid Omen or Trial Omen. The effect randomly picks one every time it spawns a particle.
+- Trial Spawner particles (1.2+); the particles that appear when activating a regular or ominous Trial Spawner. The effect randomly picks one every time it spawns a particle.
+- Torch particles (1.2+); both regular and soul variants. The effect randomly picks one every time it spawns a particle.
 
 The potion the particles appear depends on the particle. Some particles appear centered on the player, while others appear at the player's feet and so on.
 
@@ -30,3 +33,4 @@ Particle is not mutually exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Added Omen particles, Trial spawner particles and Torck particles|
