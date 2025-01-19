@@ -1,7 +1,7 @@
 Equipment Randomizer is an Interval Chaos Effect. It lasts anywhere from 1800 to 2800 ticks when applied, and activates once every 40 to 60 ticks.
 
 ## Effects
-When active, Equipment Randomizer randomizes the held equipment of any Zombie, Zombie Villager, Drowned, Husk, Skeleton, Stray, Wither Skeleton, Piglin, Piglin Brute, Zombified Piglin, or Giant within 20 blocks of the player every time it activates. When a mob has their equipment randomized, the helmet, chestpiece, leggings, boots, mainhand and offhand slot and randomized. Every randomization, there is a 10% chance that nothing will be equipped in a given slot for that mob. If they are given something for that slot, then every possible option that mob can be given are equally likely. Armor items will have a random armor trim applied. Any item may be enchanted if possible depending on local difficulty, with the level of enchant also being dependent on local difficulty. The options are listed in the following subsections. 
+When active, Equipment Randomizer randomizes the held equipment of any Zombie, Zombie Villager, Drowned, Husk, Skeleton, Stray, Wither Skeleton, Bogged (version 1.2+), Piglin, Piglin Brute, Zombified Piglin, or Giant within 20 blocks of the player every time it activates. When a mob has their equipment randomized, the helmet, chestpiece, leggings, boots, mainhand and offhand slot and randomized. Every randomization, there is a 10% chance that nothing will be equipped in a given slot for that mob. If they are given something for that slot, then every possible option that mob can be given are equally likely. Armor items will have a random armor trim applied. Any item may be enchanted if possible depending on local difficulty, with the level of enchant also being dependent on local difficulty. The options are listed in the following subsections. 
 
 ### Head Options
 These are the options that can appear in the mob's head slot.
@@ -66,4 +66,4 @@ Equipment Randomizer is not mutually exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-
+|1.2    |Added Bogged to list of affect mobs.|
