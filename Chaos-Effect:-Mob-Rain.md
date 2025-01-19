@@ -74,6 +74,8 @@ All living entities spawn without equipment, even if they would normally always 
 
 Any mob spawned by this effect will be persistent if it is hostile. Regardless, it will automatically despawn 2400 ticks after the effect expires. If the mob transformed (Like a Piglin into a Zombified Piglin), they will not despawn and will remain persistent.
 ## Applicability
+Mob Rain can not be the first effect a player receives after spawning in the world for the first time.
+
 Mob Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player mus just be exposed to the sky for Mob Rain to apply. However, even if these conditions are met, there is a 25% chance that Mob Rain can't be selected.
 
 ## Exclusivity
