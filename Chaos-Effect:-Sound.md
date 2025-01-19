@@ -26,8 +26,8 @@ Sound plays a random sound from the options below:
 
 In version 1.2, Sound can also pick from the following:
 - Vault Activating
-- Ominous Trial Spawner Activating
-- Ominous Trial Spawning an Item
+- Ominous Trial Spawner Being Engulfed by Trial Omen
+- Ominous Trial Preparing to Spawn an Item
 - Ambient Cave Noises
 - Note Block Pling
 
