@@ -16,7 +16,7 @@ Multi Chaos Effects are a *special subtype* of Instant Chaos Effects. Multi Chao
 
 ## Lasting Chaos Effects
 
-Lasting Chaos Effects are Chaos Effects with a duration. These Chaos Effects may have an effect that is constantly applied or active for the full duration, or has an effect that occurs a few times during the duration. There a three types of Lasting Chaos Effects.
+Lasting Chaos Effects are Chaos Effects with a duration. These Chaos Effects may have an effect that is constantly applied or active for the full duration, or has an effect that occurs a few times during the duration. There a four main types of Lasting Chaos Effects.
 
 #### Timed Chaos Effects
 
@@ -28,7 +28,7 @@ Attribute Chaos Effects are a small type of Lasting Chaos Effects. They work by 
 
 #### Triggered Chaos Effects 
 
-Triggered Chaos Effects are another small type of Lasting Chaos Effects. They have a set amount of times they can activate during the duration. After they've "activated" that set number of times, it won't activate any more for the duration and the effect duration must naturally expire before it can be applied again.
+Triggered Chaos Effects are another small type of Lasting Chaos Effects. They have a set amount of times they can activate during the duration. After they've "activated" or "triggered" that set number of times, it won't activate any more for the duration and the effect duration must naturally expire before it can be applied again.
 
 #### Interval Chaos Effects
 Introduced in 1.1, Interval Chaos Effects are a small type of Lasting Chaos Effects. They have an effect that periodically activates. The time it takes for it to activate again is called the activation interval. Some Interval Chaos Effects have a fixed activation interval, whereas others have activation intervals that change in length every activation.
