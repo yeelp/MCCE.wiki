@@ -60,8 +60,23 @@ The stack will have lore indicating the amount of hunger and saturation it resto
 ### Glider
 Component Compensation only modifies this component if the stack is equippable, either naturally or through this effect and has a 10% chance to remove gliding abilities of this stack. Otherwise, the stack will allow the player to glide similar to an Elytra when equipped.
 
+The stack will have lore indication that it allows gliding while equipped, so long as it has this component.
+
 ### Hide Tooltip
-Component Compensation will give the 
+Component Compensation has a 10% chance of removing this component, making the tooltip visible. Otherwise, the stack's tooltip will be hidden.
+
+### Item Model
+Component Compensation will set the item's model to a random item.
+
+### Lore
+Component Compensation will give the stack 2-30 lines of lore, replacing any lore given by this option in particular, with each line of lore being up to 49 characters in length. Each line will have a random color, and may randomly be any of bold, italic, underline, strikethrough or obfuscated; each having a 50% chance of occurring and are independent.
+
+### Max Damage
+Component Compensation will only modify this component if the stack is damageable. It will be given a random max damage with no upper bound.
+
+The stack will have lore indicating the number of uses it has total so long as it has this component.
+
+
 ## Applicability
 
 ## Exclusivity
