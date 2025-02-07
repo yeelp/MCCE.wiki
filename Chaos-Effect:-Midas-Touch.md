@@ -32,3 +32,4 @@ Midas Touch is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/w
 |1.0    |Introduced|
 |1.01   |Midas Touch now uses block tags for checking pressure plates, and now correctly transmutes pressure plates into Light Weighted Pressure Plates|
 |1.1    |Golden Apples are no longer transmuted into Raw Gold|
+|1.2    |Now mutually exclusive with Netherite Transmutation|
