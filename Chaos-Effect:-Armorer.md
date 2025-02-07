@@ -6,8 +6,10 @@ Armorer sets the player's armor to a random value between 1 (inclusive) and 20 (
 It can be thought of as [Cycle of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life), but for armor.
 
 ## Applicability
+Armorer is always applicable.
 
 ## Exclusivity
+Armorer is not mutually exclusive with any other Chaos Effect.
 
 ## History
 |Version|Notes|
