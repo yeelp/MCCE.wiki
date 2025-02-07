@@ -1,7 +1,7 @@
 Cookie Cutter is an Instant Chaos Effect.
 
 ## Effects
-Cookie Cutter gives the player a Cookie with Sharpness IX and Curse of Vanishing.
+Cookie Cutter gives the player a Cookie with Sharpness IX and Curse of Vanishing. It also has lore saying "It's a real cookie cutter."
 
 ## Applicability
 Cookie Cutter is only applicable if the player's inventory has an open slot.
