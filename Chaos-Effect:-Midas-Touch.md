@@ -24,7 +24,7 @@ All transmutations will maintain durability proportional to the percentage of du
 Midas Touch is always applicable.
 
 ## Exclusivity
-Midas Touch is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+Midas Touch is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble) and [Netherite Transmutation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Netherite-Transmutation).
 
 ## History
 |Version|Notes|
