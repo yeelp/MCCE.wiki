@@ -13,3 +13,4 @@ Crumble is mutually exclusive with [Midas Touch](https://github.com/yeelp/MCCE/w
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Netherite Transmutation|
