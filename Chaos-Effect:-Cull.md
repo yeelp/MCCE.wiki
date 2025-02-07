@@ -1,4 +1,4 @@
-Cull is an Inatant Chaos Effect.
+Cull is an Instant Chaos Effect.
 
 ## Effects
 Cull despawns all non-player and non-Ender Dragon entities within a 64 block radius centered on the player.
