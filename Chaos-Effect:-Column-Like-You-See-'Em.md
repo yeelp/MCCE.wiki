@@ -7,9 +7,10 @@ While active, any block the player breaks will have all blocks with the same X a
 Column Like You See 'Em is always applicable.
 
 ## Exclusivity
-Column Like You See 'Em is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+Column Like You See 'Em is mutually exclusive with [Unbreakable](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Unbreakable) and [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Unbreakable|
