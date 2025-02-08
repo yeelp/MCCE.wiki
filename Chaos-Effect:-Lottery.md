@@ -22,7 +22,7 @@ Lottery is triggered when the player breaks a block with a pickaxe that has the 
 Only the listed items will drop from Lottery, and only one item type will drop. The amount of items dropped is a random amount from a single item (1) to a full stack (64). The item is dropped with a higher velocity then regular block drops, with a lateral velocity contained in the range `(-e/10, e/10)`, and vertical velocity contained in the range `(0, e/10)`, where *e* is Euler's constant.
 
 ## Applicability
-Lottery is always applicable.
+Lottery is always applicable unless [Unbreakable](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Unbreakable) is active. If it is, then Lottery is only applicable is Unbreakable has no triggers remaining.
 
 ## Exclusivity
 Lottery is not mutually exclusive with any Chaos Effect.
