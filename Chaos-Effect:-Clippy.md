@@ -13,3 +13,4 @@ Clippy is mutually exclusive with [Bouncy](https://github.com/yeelp/MCCE/wiki/Ch
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
+|1.2    |Now mutually exclusive with Smack Down|
