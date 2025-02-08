@@ -17,9 +17,10 @@ The net effect is the player's hunger will tend towards 10 and effectively stay 
 Equilibrium is always applicable
 
 ## Exclusivity
-Equilibrium is mutually exclusive with [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life) and [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death).
+Equilibrium is mutually exclusive with [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life), [Food Chain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Food-Chain) and [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Food Chain|
