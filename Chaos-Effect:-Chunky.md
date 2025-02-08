@@ -7,9 +7,10 @@ While Chunky is active, whenever a player breaks a block, all the blocks in that
 Chunky is always applicable
 
 ## Exclusivity
-Chunky is mutually exclusive with [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
+Chunky is mutually exclusive with [Unbreakable](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Unbreakable) and [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Unbreakable|
