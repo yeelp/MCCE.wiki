@@ -9,7 +9,7 @@ It can be thought of as [Cycle of Life](https://github.com/yeelp/MCCE/wiki/Chaos
 Food Chain is always applicable.
 
 ## Exclusivity
-Food Chain is mutually exclusive with [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium)
+Food Chain is mutually exclusive with [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium).
 
 ## History
 |Version|Notes|
