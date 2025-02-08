@@ -7,9 +7,10 @@ The player accelerates upwards at *e* units per tick, per tick.
 To The Moon is always applicable.
 
 ## Exclusivity
-To The Moon is not mutually exclusive with any Chaos Effect.
+To The Moon is mutually exclusive with [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down) and [Shakeweight](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Shakeweight).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Smack Down and Shakeweight|
