@@ -31,3 +31,4 @@ Lottery is not mutually exclusive with any Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |If Unbreakable is active, Lottery is only applicable if it has no triggers remaining|
