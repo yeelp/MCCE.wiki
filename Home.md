@@ -29,6 +29,13 @@ For configuring Optional Chaos Effects, check out the [Config](https://github.co
 
 The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are mods inspired by the mod ["Super Mario 64: Chaos Edition"](https://mario64hacks.fandom.com/wiki/Super_Mario_64_Chaos_Edition) and function very similarly. MCCE aims to capture a similar kind of play experience; offering hectic, chaotic, "seemingly sentient" gameplay.
 
+|Version|Number of Unique Chaos Effects|Minecraft Versions Supported|
+|:-----:|:----------------------------:|:--------------------------:|
+|1.0|40|1.19.4|
+|1.01-1.02|40|1.20.1|
+|1.1.0-1.1.1|62|1.20.1-1.20.4|
+|1.2.0|84|1.21.3|
+
 # Little Trivia Section
 The following 34 of 62 possible Chaos Effects appear in the 1.1 trailer, in order of appearance:
 - [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
