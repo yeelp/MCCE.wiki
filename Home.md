@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/yeelp/MCCE/1.19/images/MCCE_logo.png)
+![](https://raw.githubusercontent.com/yeelp/MCCE/1.21.3/images/newtitle.png)
 
 # Introduction
 Welcome to the MCCE wiki!
