@@ -7,12 +7,13 @@ This wiki documents mechanics and features of MCCE! It includes a breakdown of t
 
 MCCE is a mod that has a **drastically different play experience** if **played blind**. Reading the wiki in detail will prevent a blind play experience. Note the experience isn't ruined by playing blind, it's just different.
 
-If you want to see what MCCE is all about, check out the 1.1 trailer on YouTube:
+If you want to see what MCCE is all about, check out the 1.2 trailer on YouTube:
 
-[![Chaos Edition Trailer](https://img.youtube.com/vi/5Jm8BnikZ3U/0.jpg)](https://youtu.be/5Jm8BnikZ3U)
+[![Chaos Edition Trailer](https://img.youtube.com/vi/UqdbsW8NFL4/0.jpg)](https://youtu.be/UqdbsW8NFL4)
 
 #### Older Trailers
 - [1.0.2 Trailer](https://youtu.be/QMwUW1b83pU)
+- [1.1 Trailer](https://youtu.be/5Jm8BnikZ3U)
 
 # Terminology
 A list of commonly used terms throughout the wiki in regards to this mod.
@@ -37,6 +38,47 @@ The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are 
 |1.2.0|84|1.21.3|
 
 # Little Trivia Section
+The following 43 of 84 possible Chaos Effects appear in the 1.2 trailer, in order of appearance:
+- [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
+- [Builder](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Builder) (Spawned Pillager Outpost)
+- [My Body As A Shield](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-My-Body-As-A-Shield)
+- [Netherite Transmutation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Netherite-Transmutation)
+- [Reorganize](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Reorganize) (You can see the Bed in the helmet slot that was placed by the effect)
+- [Item Evaporation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Evaporation) (You can see items that were evaporated in the inventory)
+- [Gasp](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Gasp)
+- [XP Randomizer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-XP-Randomizer)
+- [Simon Says](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Simon-Says)
+- [Ambidextrous](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ambidextrous)
+- [Armorer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Armorer)
+- [Size 'Em Up](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Size-'Em-Up) (On the Salmons and Endermite)
+- [Infestation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Infestation)
+- [Ante Up](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ante-Up)
+- [Double Trouble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Double-Trouble) (From Ante Up, picking [Giant](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Giant) and Simon Says)
+- [Undead](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Undead)
+- [Stick It To Them](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Stick-It-To-Them)
+- [Food Chain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Food-Chain)
+- [Stutter Sound](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Stutter-Sound)
+- [To The Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-The-Moon)
+- [Parting Gift](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Parting-Gift)
+- [Particle](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Particle) (Spawning bubble particles)
+- [Triple Threat](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Triple-Threat) (From Ante Up, picking [Ghast](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ghast), [Iron Man](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Iron-Man) and [Magnet](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Magnet))
+- [SuperFish!](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-SuperFish!)
+- [Gotta Blast](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Gotta-Blast)
+- [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down)
+- [Fish Launcher](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Fish-Launcher)
+- [Grummbone](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Grummbone)
+- [Item Rain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Rain)
+- [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy)
+- [Equipment Randomizer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equipment-Randomizer)
+- [Ender DriveThru](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ender-DriveThru)
+- [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death)
+- [Component Compensation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Component-Compensation)
+- [Wither](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Wither)
+- [Crumble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Crumble)
+- [Lovable Phantom](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lovable-Phantom)
+- [Mob Vision](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Vision)
+- [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium)
+
 The following 34 of 62 possible Chaos Effects appear in the 1.1 trailer, in order of appearance:
 - [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
 - [Repeating](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Repeating) (Repeated [Sound](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sound) 3 times)
