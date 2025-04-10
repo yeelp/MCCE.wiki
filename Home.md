@@ -38,7 +38,7 @@ The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are 
 |1.2.0|84|1.21.3|
 
 # Little Trivia Section
-The following 43 of 84 possible Chaos Effects appear in the 1.2 trailer, in order of appearance:
+The following 44 of 84 possible Chaos Effects appear in the 1.2 trailer, in order of appearance:
 - [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
 - [Builder](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Builder) (Spawned Pillager Outpost)
 - [My Body As A Shield](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-My-Body-As-A-Shield)
@@ -78,6 +78,7 @@ The following 43 of 84 possible Chaos Effects appear in the 1.2 trailer, in orde
 - [Lovable Phantom](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lovable-Phantom)
 - [Mob Vision](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Vision)
 - [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium)
+- [Bouncy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bouncy)
 
 The following 34 of 62 possible Chaos Effects appear in the 1.1 trailer, in order of appearance:
 - [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
