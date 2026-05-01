@@ -1,4 +1,4 @@
-Paint is a Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks.
+Paint is am Optional Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks.
 
 ## Effects
 Paint prevents the game from clearing the frame buffer every frame, preventing the screen from updating. This creates a painting effect where each previous frame is drawn on top of each other. The frame buffer is cleared once every 800 ticks.
