@@ -6,10 +6,10 @@ Paint prevents the game from clearing the frame buffer every frame, preventing t
 Paint sometimes causes items in the hotbar and inventory to stop rendering. The items may eventually render again, but isn't guaranteed when the effect ends. The only way to make the items render again is to restart the game. 
 
 ## Applicability
-Paint is always applicable.
+Paint is applicable if [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow) is not active. If Paint is active, Rainbow can still be applied.
 
 ## Exclusivity
-Paint is mutually exclusive with [Mob Vision](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Vision), [Colour Inversion](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Colour-Inversion), [Bake](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bake) and [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow)
+Paint is mutually exclusive with [Mob Vision](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mob-Vision), [Colour Inversion](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Colour-Inversion) and [Bake](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bake).
 
 ## Enabling
 In the config file under the `game` section is the option `paint`. It is default to `false`. Setting it to `true` allows Paint to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
