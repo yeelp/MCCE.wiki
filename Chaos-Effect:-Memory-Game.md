@@ -7,9 +7,11 @@ When Memory Game is applied, the player's HUD is hidden, the same way it would b
 Memory Game is always applicable.
 
 ## Exclusivity
-Memory Game is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow).
+Memory Game is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow), [Simon Says](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Simon-Says) and [Spin to Win](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Spin-to-Win).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.2    |Now mutually exclusive with Simon Says|
+|1.3    |Now mutually exclusive with Spin to Win|
