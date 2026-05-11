@@ -5,7 +5,7 @@ Magnet draws all non-player entities within 40 blocks of the player towards them
 
 In version 1.1, Magnet struggles to move living entities upwards as gravity will overcome the force attempting the lift the mob.
 
-In version 1.2+ entities moved by this effect ignore gravity and will move towards the player at the same speed mo matter the direction they are moving.
+In version 1.2+ entities moved by this effect ignore gravity and will move towards the player at the same speed no matter the direction they are moving.
 
 ## Applicability
 Magnet is always applicable.
