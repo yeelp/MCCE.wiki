@@ -7,7 +7,7 @@ Mosaic applies a mosaic shader. This is the same kind of mosaic shader applied t
 Mosaic is always applicable.
 
 ## Exclusivity
-Mosaic is mutually exclusive with [Grayscale](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Grayscale), [Sepia](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sepia) and [Colour Inversion](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Colour-Inversion).
+Mosaic is mutually exclusive with [Grayscale](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Grayscale), [Sepia](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sepia), [Bake](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bake) and [Colour Inversion](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Colour-Inversion).
 
 ## History
 |Version|Notes|
