@@ -7,7 +7,7 @@ Grayscale applies a shader that renders the world in grayscale. HUD elements are
 Grayscale is always applicable.
 
 ## Exclusivity
-Grayscale is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow) and [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game)
+Grayscale is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow), [Sepia](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sepia), [Mosaic](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mosaic), [Colour Inversion](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Colour-Inversion) and [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game)
 
 ## History
 |Version|Notes|
