@@ -13,4 +13,5 @@ Gotta Blast is mutually exclusive with [Sluggish](https://github.com/yeelp/MCCE/
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
-|1.1    |Now mutually exclusive with the Sluggish Chaos Effect|
+|1.1    |Now mutually exclusive with the Sluggish|
+|1.3    |Now mutually exclusive with Pushy|
