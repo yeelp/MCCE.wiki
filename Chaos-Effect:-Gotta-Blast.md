@@ -7,7 +7,7 @@ When Gotta Blast is applied, it slowly increases the player's speed attribute. E
 Gotta Blast is always applicable.
 
 ## Exclusivity
-Gotta Blast is mutually exclusive with [Sluggish](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sluggish).
+Gotta Blast is mutually exclusive with [Sluggish](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sluggish) and [Pushy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Pushy).
 
 ## History
 |Version|Notes|
