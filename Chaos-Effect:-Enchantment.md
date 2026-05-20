@@ -25,6 +25,12 @@ The Enchantment effect will randomly apply up to 4 enchantments to the item, dra
 - Swift Sneak
 - Unbreaking
 
+From version 1.3+, the following enchantments are also possible:
+- Lunge
+- Density
+- Breach
+- Channeling
+
 If the selected enchantment is a curse, the curse is applied at level 1. Otherwise, the enchantment is applied at a random level between 1 and 10. For some enchantments like Efficiency, this can create powerful tools. For other Enchantments like Mending or Aqua Affinity, the level of the enchantment has no effect on how the enchantment functions. Even if the enchantment would have no effect on the item, it can still be applied. Since the Chaos Effect only enchants the item in the player's main hand, this means getting enchantments like Protection, Swift Sneak, or other armor enchantments will most likely be useless unless the player is holding a piece of armor when the effect is applied; Enchantment will not apply enchantments to the player's armor if they are wearing any, only the main hand item. Since every enchantment is selected with equal probability, and the number of enchantments to apply is selected with equal probability, the chance of getting a specific enchantment is ~13.89%.
 
 ## Applicability
@@ -37,3 +43,4 @@ Enchantment is not mutually exclusive with any Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.0    |Introduced|
+|1.3    |Lunge, Density, Breach and Channeling added as possible options|
