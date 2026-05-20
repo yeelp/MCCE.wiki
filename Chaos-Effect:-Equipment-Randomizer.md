@@ -5,7 +5,7 @@ When active, Equipment Randomizer randomizes the held equipment of any Zombie, Z
 
 ### Head Options
 These are the options that can appear in the mob's head slot.
-- Any helmet (Turtle, Leather, Gold, Chain, Iron, Diamond, Netherite)
+- Any helmet (Turtle, Leather, Copper, Gold, Chain, Iron, Diamond, Netherite)
 - Beacon
 - Dragon Head
 
@@ -18,23 +18,24 @@ If a Beacon is chosen, a random buff from the options below will be given to the
 ### Chestpiece Options
 These are the options that can appear in the mob's chestpiece slot.
 - Elytra
-- Any Chestplate (Leather, Gold, Chain, Iron, Diamond, Netherite)
+- Any Chestplate (Leather, Copper, Gold, Chain, Iron, Diamond, Netherite)
 
 ### Leggings Options
 These are the options that can appear in the mob's leggings slot.
-- Any Leggings (Leather, Gold, Chain, Iron, Diamond, Netherite)
+- Any Leggings (Leather, Copper, Gold, Chain, Iron, Diamond, Netherite)
 
 ### Boots
 These are the options that can appear in the mob's boots slot.
-- Any Boots (Leather, Gold, Chain, Iron, Diamond, Netherite)
+- Any Boots (Leather, Copper, Gold, Chain, Iron, Diamond, Netherite)
 
 ### Mainhand
 These are the options that can appear in the mob's mainhand slot.
-- Any Axe (Wood, Stone, Gold, Iron, Diamond, Netherite)
-- Any Pickaxe (Wood, Stone, Gold, Iron, Diamond, Netherite)
-- Any Shovel (Wood, Stone, Gold, Iron, Diamond, Netherite)
-- Any Hoe (Wood, Stone, Gold, Iron, Diamond, Netherite)
-- Any Sword (Wood, Stone, Gold, Iron, Diamond, Netherite)
+- Any Axe (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
+- Any Pickaxe (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
+- Any Shovel (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
+- Any Hoe (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
+- Any Sword (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
+- Any Spear (Wood, Stone, Copper, Gold, Iron, Diamond, Netherite)
 - Bow
 - Trident
 - Totem of Undying
@@ -49,7 +50,7 @@ These are the options that can appear in the mob's offhand slot. There is a 90% 
 - Tipped Arrow
 - Debug Stick
 
-If a Tipped Arrow is given, it will have on of these potion effects:
+If a Tipped Arrow is given, it will have one of these potion effects:
 - Instant Harming II
 - Weakness I (0:30)
 - Poison II (0:02)
@@ -66,4 +67,5 @@ Equipment Randomizer is not mutually exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Added Bogged to list of affect mobs.|
+|1.2    |Added Bogged to list of affect mobs|
+|1.3    |Can now equip copper tools and armor|
