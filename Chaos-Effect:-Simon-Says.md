@@ -16,9 +16,10 @@ The effect triggers when the requested action is performed successfully and Simo
 Simon Says is only applicable if the player is not sneaking and not submerged in water.
 
 ## Exclusivity
-Simon Says is mutually exclusive with [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game).
+Simon Says is mutually exclusive with [Memory Game](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Memory-Game) and [Rave](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rave).
 
 ## History
 |Version|Notes|
 |:-----:|:---:|
 |1.2    |Introduced|
+|1.3    |Now mutually exclusive with Rave|
