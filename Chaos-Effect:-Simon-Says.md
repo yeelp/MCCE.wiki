@@ -20,6 +20,6 @@ Simon Says is mutually exclusive with [Memory Game](https://github.com/yeelp/MCC
 
 ## History
 |Version|Notes|
-|:-----:|:---:|
+|:-----:|:----|
 |1.2    |Introduced|
 |1.3    |Now mutually exclusive with Rave|
