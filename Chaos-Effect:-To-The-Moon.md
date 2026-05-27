@@ -16,4 +16,4 @@ To The Moon is mutually exclusive with [Smack Down](https://github.com/yeelp/MCC
 |:-----:|:----|
 |1.0    |Introduced|
 |1.2    |Now mutually exclusive with Smack Down and Shakeweight|
-|1.3    |Acceleration reduced to half, not stops accelerating if the player is too fast or too high|
+|1.3    |Acceleration reduced to half, now stops accelerating if the player is too fast or too high|
