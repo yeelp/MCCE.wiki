@@ -13,10 +13,11 @@ Magnet is always applicable.
 In version 1.2+, Magnet only has a 75% chance of being applicable.
 
 ## Exclusivity
-Magnet is not mutually exclusive with any Chaos Effect
+Magnet is mutually exclusive with [Social Distancing](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Social-Distancing).
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
 |1.2    |Entities no longer affected by gravity, now has a 75% apply chance|
+|1.3    |Now mutually exclusive with Social Distancing|
