@@ -7,7 +7,7 @@ Press L To Levitate disables the player's gravity while active, causing them to 
 Press L To Levitate is always applicable.
 
 ## Exclusivity
-Press L To Levitate is mutually exclusive with [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down).
+Press L To Levitate is mutually exclusive with [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down) and [Rave](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rave).
 
 ## History
 |Version|Notes|
