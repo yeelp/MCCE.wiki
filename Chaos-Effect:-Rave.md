@@ -7,7 +7,7 @@ While active, Rave makes all entities within 15 blocks of the player, including 
 Rave is always applicable.
 
 ## Exclusivity
-Rave is mutually exclusive with [Simon Says](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Simon-Says), [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy) and [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down).
+Rave is mutually exclusive with [Press L to Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-to-Levitate), [Simon Says](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Simon-Says), [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy) and [Smack Down](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Smack-Down).
 
 ## History
 |Version|Notes|
