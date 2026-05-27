@@ -16,10 +16,10 @@ Block Rain is only applicable if the player's current position is exposed to the
 Block Rain is not exclusive with any other Chaos Effect.
 
 ## Enabling
-In the config file under the `game` section is the option `blockrain`. It is default to `false` (defaults to true in 1.2+). Setting it to `true` allows Block Rain to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
+In the config file under the `game` section is the option `blockrain`. It is default to `false` (defaults to `true` in 1.2+). Setting it to `true` allows Block Rain to be applied in game. If disabled, it can still be applied through the [Chaos Command](https://github.com/yeelp/MCCE/wiki/Chaos-Command) if its name is used as the argument.
 
 ## History
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Effect is no longer an Optional effect. It also can not be the first effect|
+|1.2    |Now defaults to enabled. It also can not be the first effect|
