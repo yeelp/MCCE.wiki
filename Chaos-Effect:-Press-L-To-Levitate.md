@@ -14,3 +14,4 @@ Press L To Levitate is mutually exclusive with [Smack Down](https://github.com/y
 |:-----:|:----|
 |1.0    |Introduced|
 |1.2    |Now mutually exclusive with Smack Down|
+|1.3    |Now mutually exclusive with Rave|
