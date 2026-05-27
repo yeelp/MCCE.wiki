@@ -10,7 +10,7 @@ When applied, Block Rain will cause a random block to fall from the sky every ti
 ## Applicability
 Block Rain can not be the first effect applied to a player when they spawn into the world for the first time.
 
-Block Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player mus just be exposed to the sky for Block Rain to apply. However, even if these conditions are met, there is a 25% chance that Block Rain can't be selected.
+Block Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player must just be exposed to the sky for Block Rain to apply. However, even if these conditions are met, there is a 25% chance that Block Rain can't be selected.
 
 ## Exclusivity
 Block Rain is not exclusive with any other Chaos Effect.
