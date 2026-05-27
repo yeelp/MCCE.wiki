@@ -7,9 +7,10 @@ Smack Down waits for the player to be in the air (checking every 60 ticks) and w
 Smack Down is only applicable if the player is not submerged in water.
 
 ## Exclusivity
-Smack Down is mutually exclusive with [To the Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-the-Moon), [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy) and [Press L to Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-to-Levitate).
+Smack Down is mutually exclusive with [To the Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-the-Moon), [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy) and [Press L to Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-to-Levitate) and [Rave](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rave).
 
 ## History
 |Version|Notes|
 |:-----:|:---:|
 |1.2    |Introduced|
+|1.3    |Now mutually exclusive with Rave|
