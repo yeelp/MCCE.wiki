@@ -8,12 +8,12 @@ Repeating's effect is to trigger and apply one Instant Chaos Effect every activa
 - [Double Trouble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Double-Trouble)
 - [Ghast](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ghast)
 - [Glint](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Glint)
+- [Help or Hinder](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Help-or-Hinder)
 - [Infestation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Infestation)
 - [Loot Box](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Loot-Box)
 - [Oof](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Oof)
 - [Reorganize](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Reorganize)
 - [Sound](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sound) 
-- [SuperFish!](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-SuperFish!)
 - [Switcheroo](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Switcheroo) (only in version 1.1)
 - [Twitch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Twitch)
 
