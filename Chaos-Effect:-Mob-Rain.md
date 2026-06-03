@@ -84,7 +84,7 @@ Mob Rain can not be the first effect a player receives after spawning in the wor
 Mob Rain is only applicable if the player's current position is exposed to the sky. Afterwards, it doesn't matter where the player is, the player mus just be exposed to the sky for Mob Rain to apply. However, even if these conditions are met, there is a 25% chance that Mob Rain can't be selected.
 
 ## Exclusivity
-Mob Rain is not exclusive with any other Chaos Effect.
+Mob Rain is mutually exclusive with [Size 'Em Up](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Size-'Em-Up).
 
 ## History
 |Version|Notes|
