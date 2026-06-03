@@ -30,3 +30,4 @@ Repeating is not mutually exclusive with any other Chaos Effect.
 |:-----:|:----|
 |1.1    |Introduced|
 |1.2    |Added new Builder, Component Compensation, Cookie Cutter and Loot Box effects to the list. Removed Switcheroo|
+|1.3    |Added new Help or Hinder effect to the list|
