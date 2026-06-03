@@ -2,13 +2,17 @@ Mob Rain is a Timed Chaos Effect. It lasts anywhere from 1200 to 2400 ticks when
 
 ## Effect
 When applied, Mob Rain will cause a random entity to fall from the sky every tick. The entity will spawn at the build limit and will spawn no further than 15 blocks away from the player horizontally. Only certain entities can fall from the sky in this manner, including:
+- Armadillos (as of version 1.3+)
 - Arrows
 - Axolotls
-- Bogged (as of version 1.2+)
+- Boggeds (as of version 1.2+)
 - Camels
+- Camel Husks (as of version 1.3+)
 - Cave Spiders
 - Cods
+- Copper Golems (as of version 1.3+)
 - Cows
+- Creakings (as of version 1.3+)
 - Creepers
 - Dolphins
 - Donkeys
@@ -32,6 +36,7 @@ When applied, Mob Rain will cause a random entity to fall from the sky every tic
 - Mooshrooms (Red variant only)
 - Mules
 - Pandas
+- Parcheds
 - Pigs
 - Piglins
 - Piglin Brutes
@@ -85,4 +90,5 @@ Mob Rain is not exclusive with any other Chaos Effect.
 |Version|Notes|
 |:-----:|:----|
 |1.1    |Introduced|
-|1.2    |Added Bogged to list, removed Slime and Magma Cube, lowered despawn duration to 1200 ticks after effect expires)|
+|1.2    |Added Bogged to list, removed Slime and Magma Cube, lowered despawn duration to 1200 ticks after effect expires|
+|1.3    |Added Parched and Camel Husk to the list|
