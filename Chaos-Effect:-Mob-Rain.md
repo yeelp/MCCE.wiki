@@ -91,4 +91,4 @@ Mob Rain is not exclusive with any other Chaos Effect.
 |:-----:|:----|
 |1.1    |Introduced|
 |1.2    |Added Bogged to list, removed Slime and Magma Cube, lowered despawn duration to 1200 ticks after effect expires|
-|1.3    |Added Parched and Camel Husk to the list|
+|1.3    |Added Armadillos, Parched, Camel Husk and Copper Golem to the list|
