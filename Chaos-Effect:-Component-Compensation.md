@@ -33,7 +33,7 @@ The stack will take anywhere from 0.5 to 5.5 seconds and will use a random use a
 The stack will also have lore to indicate that it is edible and the effects it provides, so long as it has this component.
 
 ### Custom Name
-Component Compensation will give the stack a custom name up to 20 characters in length, with random characters (Unicode characters 32 through 384, ignoring the control characters from 128 to 159).
+Component Compensation has a 10% chance to remove any custom name the stack has. Otherwise, it will give the stack a custom name up to 20 characters in length, with random characters (Unicode characters 32 through 384, ignoring the control characters from 128 to 159).
 
 ### Damage
 Component Compensation only modifies this component if the stack is damageable. Otherwise, it tries to pick a different component. The stack's damage will be set to a random amount, but not exceeding its max damage.
@@ -68,13 +68,13 @@ The stack will have lore indication that it allows gliding while equipped, so lo
 Component Compensation has a 10% chance of removing this component, making the tooltip visible. Otherwise, the stack's tooltip will be hidden.
 
 ### Item Model
-Component Compensation has a 10% chance of removing this component, resetting the item model. Otherwise, Component Compensation will set the item's model to a random item.
+Component Compensation will set the item's model to a random item.
 
 ### Lore
 Component Compensation will give the stack 2-30 lines of lore, replacing any lore given by this option in particular, with each line of lore being up to 49 characters in length. Each line will have a random color, and may randomly be any of bold, italic, underline, strikethrough or obfuscated; each having a 50% chance of occurring and are independent.
 
 ### Max Damage
-In versions 1.2 and below, Component Compensation will only modify this component if the stack is damageable. In version 1.3+ Component Compensation can modify this component on any item. It has a 10% chance of removing the max damage of this itemIt will be given a random max damage with no upper bound. Items that don't normally take durability damage are unaffected unless they have another component modification that allows the item to function as a tool or shield to thus take durability damage.
+In versions 1.2 and below, Component Compensation will only modify this component if the stack is damageable. In version 1.3+ Component Compensation can modify this component on any item. It will be given a random max damage with no upper bound. Items that don't normally take durability damage are unaffected unless they have another component modification that allows the item to function as a tool or shield to thus take durability damage.
 
 The stack will have lore indicating the number of uses it has total so long as it has this component.
 
@@ -93,16 +93,18 @@ Component Compensation will only modify this component if the stack is Suspiciou
 Added in 1.3, Component Compensation will give the stack a random swing animation, from no animation, the standard animation or the stab animation (normally used by spears).
 
 ### Tool
-Component Compensation will only modify this component if the stack is damageable. First, it has a 10% chance to remove. The stack will be able to function as either a pickaxe, shovel, axe or hoe.
+Component Compensation will only modify this component if the stack is damageable. First, it has a 10% chance to remove the component. Otherwise, the stack will be able to function as either a pickaxe, shovel, axe or hoe. It then rolls a 50% chance to give the tool another tool functionality, and keeps rolling this chance until it fails or it gives the stack all tool functionality. The tool is then given a random mine speed in the range [0,6) and a random amount of durability consumed per use in the range [0,19].
+
+The stack will have lore explaining what tool(s) it functions as and how much durability is consumed on use.
 
 ### Trim
-Component Compensation will only modify this component if the stack is trimmable armor. It randomizes the armor trim to a random pattern and material.
+Component Compensation will only modify this component if the stack is trimmable armor. It has a 10% chance to remove the armor's trim. Otherwise, it randomizes the armor trim to a random pattern and material.
 
 ### Unbreakable
-Component Compensation will only modify this component if the stack is damageable. It makes the stack unbreakable. If the stack gets this modification, it is never removed; the stack will always be unbreakable.
+Component Compensation will only modify this component if the stack is damageable. It has a 10% chance to remove this ability from the stack. Otherwise, it makes the stack unbreakable.
 
 ### Use Cooldown
-Component Compensation will add the stack to either Cooldown Group A or Cooldown Group B. Items in Group A share the same cooldown; using one will apply its cooldown duration to the others and similarly for Group B. The cooldown duration given is up to 480 **seconds**.
+Component Compensation will have a 10% chance to remove the use cooldown from the item. Otherwise, it will add the stack to either Cooldown Group A or Cooldown Group B. Items in Group A share the same cooldown; using one will apply its cooldown duration to the others and similarly for Group B. The cooldown duration given is up to 480 **seconds**.
 
 ## Applicability
 Component Compensation is only applicable if the players inventory is non-empty.
