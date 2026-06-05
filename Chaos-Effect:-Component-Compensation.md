@@ -151,6 +151,6 @@ Component Compensation is not mutually exclusive with any other Chaos Effect.
 
 ## History
 |Version|Notes|
-|:-----:|:---:|
+|:-----:|:----|
 |1.2    |Introduced|
 |1.3    |Max damage component now applicable to any item. Added swing animation, tool, weapon, piercing, kinetic, blocks attacks, tooltip style, use remainder, written book and bees as potential component modifications|
