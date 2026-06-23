@@ -19,3 +19,4 @@ Rainbow is mutually exclusive with [Memory Game](https://github.com/yeelp/MCCE/w
 |1.0    |Introduced|
 |1.2    |Disabled. The effect still exists in code, but is blacklisted from being chosen.|
 |1.3    |Re enabled and made mutually exclusive with Grayscale.|
+|1.3.1  |Fixed a bug that causes Rainbow to desync and not shift the hue, but keep it red.|
