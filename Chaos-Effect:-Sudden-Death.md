@@ -5,6 +5,8 @@ Sudden Death sets the player's maximum health to 1 and sets their attack damage 
 
 As of version 1.2+, Sudden Death also gives the player the Strength effect. This is to indicate that the player's attack damage has increased, but the changes to the player's attack strength is unchanged form previous versions.
 
+As of version 1.3.1+, if the player dies 20 times while Sudden Death is active, or dies 5 times within 120 ticks, Sudden Death immediately ends.
+
 ## Applicability
 Sudden Death is applicable so long as the player doesn't have the Wither status effect.
 
@@ -17,3 +19,4 @@ Sudden Death is mutually exclusive with [Cycle Of Life](https://github.com/yeelp
 |1.0    |Introduced|
 |1.1    |Now mutually exclusive with the new Undead, Bat Bomb, Lovable Phantom and Hearty Chaos Effects|
 |1.2    |Now applies Strength effect|
+|1.3.1  |Now ends early if the player dies too much or enters an infinite death loop|
