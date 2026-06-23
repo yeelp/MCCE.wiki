@@ -44,3 +44,4 @@ Enchantment is not mutually exclusive with any Chaos Effect.
 |:-----:|:----|
 |1.0    |Introduced|
 |1.3    |Lunge, Density, Breach and Channeling added as possible options|
+|1.3.1  |Fixed bug where an already enchanted item would have their enchantments removed, but no new enchantments applied|
