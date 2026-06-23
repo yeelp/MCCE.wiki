@@ -36,6 +36,7 @@ The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are 
 |1.01-1.02|40|1.20.1|
 |1.1.0-1.1.1|62|1.20.1-1.20.4|
 |1.2.0|84|1.21.3|
+|1.3.0-1.3.1|106|1.21.11|
 
 # Little Trivia Section
 The following 44 of 84 possible Chaos Effects appear in the 1.2 trailer, in order of appearance:
