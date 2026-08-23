@@ -9,11 +9,12 @@ MCCE is a mod that has a **drastically different play experience** if **played b
 
 If you want to see what MCCE is all about, check out the 1.2 trailer on YouTube:
 
-[![Chaos Edition Trailer](https://img.youtube.com/vi/UqdbsW8NFL4/0.jpg)](https://youtu.be/UqdbsW8NFL4)
+[![Chaos Edition Trailer](https://img.youtube.com/vi/G997wcJWi_c/0.jpg)](https://youtu.be/G997wcJWi_c)
 
 #### Older Trailers
 - [1.0.2 Trailer](https://youtu.be/QMwUW1b83pU)
 - [1.1 Trailer](https://youtu.be/5Jm8BnikZ3U)
+- [1.2 Trailer](https://youtu.be/UqdbsW8NFL4)
 
 # Terminology
 A list of commonly used terms throughout the wiki in regards to this mod.
@@ -39,6 +40,55 @@ The inspiration for MCCE comes from its namesake. "Chaos Edition" type mods are 
 |1.3.0-1.3.1|106|1.21.11|
 
 # Little Trivia Section
+The following 47 of 106 possible Chaos Effects appear in the 1.3 trailer, in order of appearance:
+- [Gasp](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Gasp)
+- [Hotbar Roulette](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Hotbar-Roulette)
+- [Butter Fingers](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Butter-Fingers)
+- [Magnet](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Magnet)
+- [Ambidextrous](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Ambidextrous)
+- [Midas Touch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Midas-Touch)
+- [To The Moon](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-To-The-Moon)
+- [Grummbone](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Grummbone) (on the Spider)
+- [Size 'Em Up](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Size-'Em-Up) (on the Spider)
+- [Parting Gift](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Parting-Gift) (Weaving effect is present)
+- [Component-Compensation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Component-Compensation) (Is what made the Stick and subsequent Raw Gold protect from death)
+- [Fish Launcher](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Fish-Launcher)
+- [Sudden Death](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sudden-Death)
+- [Glint](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Glint) (Was applied to stack of Raw Gold and Wheat)
+- [Cookie Cutter](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cookie-Cutter)
+- [My Body as a Shield](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-My-Body-as-a-Shield)
+- [Twitch](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Twitch)
+- [Going Big](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Going-Big)
+- [Hearty](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Hearty)
+- [Spin To Win](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Spin-to-Win)
+- [Grayscale](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Grayscale)
+- [Around the World](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Around-the-World)
+- [Equipment Randomizer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equipment-Randomizer)
+- [Rainbow](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rainbow)
+- [Press L To Levitate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Press-L-To-Levitate)
+- [Mosaic](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Mosaic)
+- [Flipping Out](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Flipping-Out)
+- [Pushy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Pushy)
+- [Clippy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clippy)
+- [Double Trouble](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Double-Trouble) (Applied [Sepia](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Sepia) and Hotbar Roulette)
+- [Lovable Phantom](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lovable-Phantom)
+- [Social Distancing](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Social-Distancing)
+- [Repeating](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Repeating) (Applied Twitch 4 times)
+- [XP Randomizer](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-XP-Randomizer)
+- [Rave](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rave)
+- [Rotate](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Rotate)
+- [Chunky](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Chunky) (You can see the sections dug out by with the effect)
+- [Chicken Fountain](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Chicken-Fountain)
+- [Reorganize](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Reorganize) (You can see the Birch log that was placed in the helmet slot)
+- [Item Evaporation](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Item-Evaporation)
+- [Equilibrium](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Equilibrium)
+- [Bouncy](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Bouncy)
+- [Quiver](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Quiver)
+- [Lavish Lava](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Lavish-Lava)
+- [Column Like You See 'Em](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Column-Like-You-See-'Em)
+- [Clicky](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Clicky)
+- [Insomnia](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Insomnia)
+
 The following 44 of 84 possible Chaos Effects appear in the 1.2 trailer, in order of appearance:
 - [Cycle Of Life](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Cycle-Of-Life)
 - [Builder](https://github.com/yeelp/MCCE/wiki/Chaos-Effect:-Builder) (Spawned Pillager Outpost)
