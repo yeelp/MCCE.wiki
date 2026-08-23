@@ -7,7 +7,7 @@ This wiki documents mechanics and features of MCCE! It includes a breakdown of t
 
 MCCE is a mod that has a **drastically different play experience** if **played blind**. Reading the wiki in detail will prevent a blind play experience. Note the experience isn't ruined by playing blind, it's just different.
 
-If you want to see what MCCE is all about, check out the 1.2 trailer on YouTube:
+If you want to see what MCCE is all about, check out the 1.3 trailer on YouTube:
 
 [![Chaos Edition Trailer](https://img.youtube.com/vi/G997wcJWi_c/0.jpg)](https://youtu.be/G997wcJWi_c)
 
