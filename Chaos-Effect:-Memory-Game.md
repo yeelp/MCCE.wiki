@@ -14,4 +14,4 @@ Memory Game is mutually exclusive with [Rainbow](https://github.com/yeelp/MCCE/w
 |:-----:|:----|
 |1.0    |Introduced|
 |1.2    |Now mutually exclusive with Simon Says|
-|1.3    |Now mutually exclusive with Spin to Win, Grayscale, Iconic and Scatter|
+|1.3    |Now mutually exclusive with Spin To Win, Grayscale, Iconic and Scatter|
